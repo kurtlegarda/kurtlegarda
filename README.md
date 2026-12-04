@@ -24,7 +24,7 @@ I am a passionate tech enthusiast with a flair for coding and database managemen
 
 | Category | Technologies |
 | :--- | :--- |
-| **Programming Languages** | <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> |
+| **Programming Languages** | <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/> |
 | **Databases** | <img src="https://img.shields.io/badge/IBM%20Db2-054ADA?style=flat-square&logo=ibm&logoColor=white"/> |
 | **Tools & Frontend** | <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white"/> <img src="https://img.shields.io/badge/Lucidchart-FF5E00?style=flat-square&logo=lucid&logoColor=white"/> `Jaspersoft Studio` |
 
